@@ -1,0 +1,12 @@
+{
+  "_comment": "Bundled sample calls for the no-GPU demo. Token counts are paper-anchored (GAIA/MATH/SWE scale). The demo builds a synthetic token sequence with a single marker token per call and runs the real boundary parser on it, so the split is recovered by TraceProbe, not hardcoded. Energy/carbon/cost/memory/compute are then attributed per phase. decode_rate is tokens/sec used to synthesize per-phase timing (boundary_measured=true). Off-GPU, energy is a MODELED estimate, not a measurement.",
+  "gpu_hourly_usd": 2.5,
+  "calls": [
+    {"model": "deepseek-r1", "task": "GAIA-L3", "reasoning_tokens": 3720, "answer_tokens": 300, "prefill_tokens": 850, "decode_rate": 45, "region": "US-MIDA-PJM", "num_gpus": 8},
+    {"model": "deepseek-r1", "task": "MATH-500", "reasoning_tokens": 2100, "answer_tokens": 180, "prefill_tokens": 320, "decode_rate": 45, "region": "US-MIDA-PJM", "num_gpus": 8},
+    {"model": "deepseek-r1-distill-llama-70b", "task": "GAIA-L3", "reasoning_tokens": 2600, "answer_tokens": 240, "prefill_tokens": 850, "decode_rate": 60, "region": "US-MIDA-PJM", "num_gpus": 2},
+    {"model": "qwq-32b", "task": "GAIA-L3", "reasoning_tokens": 1500, "answer_tokens": 260, "prefill_tokens": 850, "decode_rate": 80, "region": "SE", "num_gpus": 1},
+    {"model": "qwq-32b", "task": "SWE-bench-Lite", "reasoning_tokens": 1200, "answer_tokens": 320, "prefill_tokens": 1600, "decode_rate": 80, "region": "SE", "num_gpus": 1},
+    {"model": "meta-llama/Llama-3.1-8B", "task": "GAIA-L3 (non-reasoning)", "reasoning_tokens": 0, "answer_tokens": 210, "prefill_tokens": 850, "decode_rate": 120, "region": "US-MIDA-PJM", "num_gpus": 1}
+  ]
+}

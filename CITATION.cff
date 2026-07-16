@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the paper."
+title: "TraceProbe"
+abstract: "Per-call attribution of the hidden reasoning phase in reasoning LLMs across tokens, latency, energy, carbon, cost, memory, and compute."
+authors:
+  - family-names: "Pasandi"
+    given-names: "Hannaneh B."
+    affiliation: "University of California, Berkeley"
+    orcid: "https://orcid.org/0000-0001-7311-7179"
+  - family-names: "Nadeem"
+    given-names: "Tamer"
+    affiliation: "Virginia Commonwealth University"
+    orcid: "https://orcid.org/0000-0003-3249-1978"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/hanabhp/traceprobe"
+preferred-citation:
+  type: conference-paper
+  title: "The Reasoning Tax: Profiling Test-Time Compute Carbon in Agentic AI Workloads"
+  authors:
+    - family-names: "Pasandi"
+      given-names: "Hannaneh B."
+    - family-names: "Nadeem"
+      given-names: "Tamer"
+  conference:
+    name: "Workshop on Sustainable Computer Systems (HotCarbon)"
+  year: 2026

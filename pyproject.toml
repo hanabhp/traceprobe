@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traceprobe"
+version = "0.1.0"
+description = "Per-call attribution of the hidden reasoning phase in reasoning LLMs (tokens, latency, energy, carbon, cost, memory, compute)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "Hannaneh B. Pasandi", email = "h.pasandi@berkeley.edu" },
+  { name = "Tamer Nadeem", email = "tnadeem@vcu.edu" },
+]
+keywords = ["llm", "reasoning", "carbon", "energy", "vllm", "sustainability", "inference", "telemetry"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.optional-dependencies]
+demo = ["matplotlib>=3.5"]
+gpu = ["nvidia-ml-py>=12.0"]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/hanabhp/traceprobe"
+Repository = "https://github.com/hanabhp/traceprobe"
+
+[project.scripts]
+traceprobe-demo = "traceprobe.demo:main"
+
+[tool.setuptools]
+packages = ["traceprobe"]
+
+[tool.setuptools.package-data]
+traceprobe = ["sample_traces.json"]

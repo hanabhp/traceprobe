@@ -1,0 +1,10 @@
+# Core: standard library only (no runtime deps required to import traceprobe).
+
+# Optional extras, needed only for specific features:
+matplotlib>=3.5      # demo chart (python -m traceprobe.demo)
+nvidia-ml-py>=12.0   # real GPU energy via NVML (on-GPU only)
+# Electricity Maps live grid intensity uses only the standard library (urllib);
+# set ELECTRICITYMAPS_TOKEN to enable it.
+
+# Development:
+pytest>=7.0
